@@ -1,0 +1,94 @@
+Create a professional, modern website for Huntsville Pellets LLC, a biomass fuel wholesale supplier. 
+
+COMPANY DETAILS:
+- Company Name: Huntsville Pellets LLC
+- Domain: HuntsvillePellets.com
+- Address: 1405 Southwood Dr, Huntsville, TX 77340-2479, USA
+- Business Type: Wholesale biomass fuel supplier serving worldwide customers
+- Tagline: "Quality Biomass Fuels at Wholesale Prices with Global Logistics Excellence"
+
+PRODUCTS TO FEATURE (create a dedicated page/section for each):
+1. Wood Pellets - Premium heating and industrial pellets
+2. Wood Shavings - Animal bedding and industrial applications
+3. Charcoal - BBQ and industrial grade charcoal
+4. Wood Briquettes - Compressed wood fuel blocks
+5. Firewood - Seasoned hardwood for heating
+6. Wood Chips - Landscaping and biomass fuel
+7. Sawdust - Industrial and agricultural applications
+
+REQUIRED PAGES/SECTIONS:
+1. Homepage with:
+   - Hero section with compelling headline about biomass fuel supply
+   - Featured products carousel
+   - Company value propositions (Quality, Affordability, Global Shipping)
+   - Call-to-action buttons for quotes and inquiries
+   - Trust indicators (years in business, customers served, etc.)
+
+2. Products page with:
+   - Grid layout showing all 7 products
+   - Product cards with images, descriptions, and "Get Quote" buttons
+   - Bulk pricing information
+   - Specifications and applications for each product
+
+3. About Us page featuring:
+   - Company story and mission
+   - Commitment to sustainability
+   - Why choose Huntsville Pellets LLC
+   - Certifications and quality standards
+
+4. Services section including:
+   - Wholesale pricing programs
+   - International shipping capabilities
+   - Custom packaging options
+   - Bulk order management
+   - Quality assurance
+
+5. Contact page with:
+   - Contact form for quotes and inquiries
+   - Full address and map integration
+   - Phone and email contact
+   - Business hours
+   - Form fields: Name, Company, Email, Phone, Product Interest (dropdown), Quantity Needed, Message
+
+6. Quote Request system:
+   - Multi-product quote builder
+   - Quantity calculator
+   - Shipping destination selector
+   - Estimated delivery timeframes
+
+DESIGN REQUIREMENTS:
+- Color scheme: Earth tones (browns, greens) with professional accents
+- Responsive design for mobile, tablet, and desktop
+- Professional photography placeholders for products
+- Clean, modern layout emphasizing trustworthiness
+- Fast loading and SEO-optimized structure
+
+FEATURES TO IMPLEMENT:
+- Sticky navigation header
+- WhatsApp/chat widget for instant communication
+- Newsletter signup for market updates and pricing
+- Product specification PDF downloads
+- Customer testimonials section
+- FAQ section about biomass fuels
+- Sustainability/environmental impact section
+- Shipping calculator or zones map
+- Multi-language support ready structure (initially English)
+
+TECHNICAL REQUIREMENTS:
+- Use modern HTML5, CSS3 (Tailwind CSS preferred), and JavaScript
+- Mobile-first responsive design
+- Contact form functionality
+- SEO meta tags and structured data
+- Fast page load optimization
+- Accessibility standards (WCAG compliance)
+
+CONTENT TONE:
+- Professional but approachable
+- Emphasize reliability and quality
+- Highlight competitive wholesale pricing
+- Focus on B2B relationships
+- Include environmental benefits of biomass fuels
+
+Add placeholder content that demonstrates the company's expertise in biomass fuels, commitment to customer service, and global logistics capabilities. Include sample product descriptions that highlight quality, applications, and benefits.
+
+Make the website immediately functional with working navigation, forms, and responsive layouts. Use placeholder images that represent the products professionally.
